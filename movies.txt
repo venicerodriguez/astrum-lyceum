@@ -1,0 +1,40 @@
+# ASTRUM LYCEUM · MOVIE SHELF
+# One movie a line:   SHELF | TITLE | LINK FROM GOOGLE DRIVE
+# To add a movie: put it in the folder ANIMATION FOR TV in Google Drive. There, tap Share, then Copy link. Add a line here with that link.
+# To take a movie off the shelf: delete its line. A new shelf name makes a new shelf.
+
+ANIMAL ADVENTURES | A Bug's Life | https://drive.google.com/file/d/1bedNzqeEYxekuhS_oAy8k0z4uZZMbkmF/view
+ANIMAL ADVENTURES | Rabbit Academy Mission Eggpossible | https://drive.google.com/file/d/1xkrsOZBFcccNPuKWc7HhkRiGEQgDRMiL/view
+ANIMAL ADVENTURES | Jungle Beat A Monster | https://drive.google.com/file/d/1EXBy7U0Ig3BrgaeiuSFrZGlPzbxGl9_9/view
+ANIMAL ADVENTURES | The Lion Guard Return of the Roar | https://drive.google.com/file/d/1pC7mpkS1huCr5XYPKNCMiBQWQCp_Y735/view
+ANIMAL ADVENTURES | The Land Before Time the Bright Circle Celebration | https://drive.google.com/file/d/1dHZa1xh4r_5Gq1pGc0gxhyRBDfyVy5Mq/view
+ANIMAL ADVENTURES | The Good Dinosaur | https://drive.google.com/file/d/1XOxQooWpWdH4MHoaIKII9e7U6gDFL3Pe/view
+ANIMAL ADVENTURES | Free Birds | https://drive.google.com/file/d/1wrGUkD5TAin7s3CRuBCiNkXxJnqRscaY/view
+ANIMAL ADVENTURES | Finding Nemo | https://drive.google.com/file/d/1CVeR9gCjFu1tq2EWaQKDdChdsZo8Nf6z/view
+ANIMAL ADVENTURES | Ice Age IV | https://drive.google.com/file/d/1WBriJW5wIOz3inK3HNgO0KwCeiwIuFmZ/view
+
+PRINCESSES AND FAIRY TALES | Aladdin the Cave of Wishes | https://drive.google.com/file/d/1JWGgsoVL3XHkkmtH17Y_pyewFACv30q5/view
+PRINCESSES AND FAIRY TALES | Unicorn | https://drive.google.com/file/d/1L-ZFhFnUtWN-VMp-6O-fyR9xF2j2BXuz/view
+PRINCESSES AND FAIRY TALES | Peter Pan Mega Episode 7 | https://drive.google.com/file/d/1tDx74mW0vZQUkY62QvztwwWgWytxtf5I/view
+PRINCESSES AND FAIRY TALES | Moana Maui's Wild Adventures | https://drive.google.com/file/d/1waEfY3ivveWtukPP9VaH99kKp1ZxZI_v/view
+PRINCESSES AND FAIRY TALES | The Little Mermaid | https://drive.google.com/file/d/1kEJAK15kreJkkwordvEL3SHCOfyDHq5G/view
+PRINCESSES AND FAIRY TALES | Thumbelina | https://drive.google.com/file/d/1Qv32XkdY0vxcHNeTHY1wyWq0z3-slGtj/view
+PRINCESSES AND FAIRY TALES | Snow White and the Seven Dwarfs | https://drive.google.com/file/d/1rjnm6xqKAh91CLiQ3MwrCLxHndGwSWJe/view
+PRINCESSES AND FAIRY TALES | Aladdin | https://drive.google.com/file/d/1HdVhu9XjqXff-lZRRhTcgNnx9GYxRCbN/view
+PRINCESSES AND FAIRY TALES | Brave | https://drive.google.com/file/d/1J1CFqlOuAiXgvRjPIDhPxu2tF6L6HMcd/view
+PRINCESSES AND FAIRY TALES | Tangled | https://drive.google.com/file/d/1qYhtg_LL1Z7I8odPni6GM-8B3gHtCbbg/view
+PRINCESSES AND FAIRY TALES | Pinocchio | https://drive.google.com/file/d/1QRUteZVV36DkdUO8Q44GEuTjD7IU_K0G/view
+
+CARS | Lightning McQueen Best Moments | https://drive.google.com/file/d/1WrIqIzGXNz_SuKYlwIb2D92UMuw_wvAh/view
+CARS | Cars On the Road Episodes 6-9 | https://drive.google.com/file/d/12dSCF0TuxUN5EHdtQuXsdelGXtRxmEta/view
+
+FAMILY ADVENTURES | Toy Story 3 in Real Life | https://drive.google.com/file/d/1wwoGOixipG8uYcZZcfhHzM72oN1dSymD/view
+FAMILY ADVENTURES | A Magical Firefly | https://drive.google.com/file/d/1AvomaKEW-CMGT6bICC2HyLfO0JFdXu8S/view
+FAMILY ADVENTURES | Home | https://drive.google.com/file/d/1RRjSIycEAxqU_ImkPbNiVo3kmudSfxpX/view
+FAMILY ADVENTURES | Ugly Dolls | https://drive.google.com/file/d/1--smC-75W8OwNiL8fB4kY9JTbH-hKRIZ/view
+FAMILY ADVENTURES | The Croods | https://drive.google.com/file/d/11YIOgty7jUbWEuj_eeO3_HRXcx0kJzmW/view
+FAMILY ADVENTURES | The Little Prince | https://drive.google.com/file/d/1FA-l2gO2HryjzHFExBMlJHqabVTc5cHq/view
+
+CARTOON FUN | Pooh's Heffalump Halloween Movie | https://drive.google.com/file/d/1qd2RYNZ-saD68n1z3MjeFQnBk8ReT_Aq/view
+CARTOON FUN | Tom and Jerry Keep Calm and Watch the Chaos | https://drive.google.com/file/d/1mCBNzgWbLzaotLkgdJOGcaWOVhPR-Z7a/view
+CARTOON FUN | Smurfs the Lost Village | https://drive.google.com/file/d/1qH9e7-hq9zdlq7NGwCAWWdAAolwxD8qF/view
