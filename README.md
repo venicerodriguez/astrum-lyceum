@@ -1,6 +1,6 @@
 # ASTRUM LYCEUM
 
-A family's own Academy. It opens with the Family Link.
+A family's own Academy. It opens with the Family Code.
 
 ## To add a movie
 
