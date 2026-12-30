@@ -79,7 +79,7 @@ function man(){var ctl=W.AbortController?new AbortController():null,tm=setTimeou
   function(){clearTimeout(tm);var j=null;try{j=JSON.parse(localStorage.getItem(N+"_M"))}catch(e){}if(!j||!j.page)throw new Error("net");return j})}
 W.FAMWEB={site:SITE,v:"",code:function(v){return ucode(v).then(function(){return true},function(){return false})},
  part:function(n){var p=MAN&&MAN.parts&&MAN.parts[n];if(!p)return Promise.reject(new Error("file"));
-  return all(p.f,null,MAN.fk?fkey():null).then(function(a){var b=new Blob(a,{type:p.t});return p.z?unz(b).blob().then(function(x){return new Blob([x],{type:p.t})}):b}).then(function(b){return URL.createObjectURL(b)})},
+  return all(p.f,null,MAN.fk&&!p.o?fkey():null).then(function(a){var b=new Blob(a,{type:p.t});return p.z?unz(b).blob().then(function(x){return new Blob([x],{type:p.t})}):b}).then(function(b){return URL.createObjectURL(b)})},
  text:function(f){return fetch(f+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.text():""},function(){return ""})}};
 man().then(function(j){MAN=j;W.FAMWEB.v=j.v;return all(j.page,function(i,n){$("fmP").textContent=i+" of "+n})})
  .then(function(a){return unz(new Blob(a)).text()})
